@@ -55,7 +55,7 @@ public class WaterData {
         this.status = status;
     }
 
-    public String getStatus(String status) {
+    public String getStatus() {
         return status;
     }
     public void setTemperature(double temperature) {
